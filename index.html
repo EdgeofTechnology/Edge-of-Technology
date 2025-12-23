@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>لبه تکنولوژی | اخبار فوری و تحلیل‌های کوتاه تکنولوژی در تلگرام</title>
+  <meta name="description" content="عضو کانال تلگرام «لبه تکنولوژی» شوید؛ خبرهای داغ فناوری، تحلیل‌های کوتاه و کاربردی، معرفی ابزارها و ترندهای روز — سریع، خلاصه و دقیق." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="theme-color" content="#0b1220" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="لبه تکنولوژی | اخبار حوزه تکنولوژی در تلگرام" />
+  <meta property="og:description" content="خبرهای داغ فناوری + تحلیل‌های کوتاه و کاربردی. همین حالا عضو شوید." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fa_IR" />
+  <meta property="og:url" content="https://t.me/Cutting_Edge_of_Technology" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="لبه تکنولوژی | اخبار حوزه تکنولوژی" />
+  <meta name="twitter:description" content="خبرهای داغ فناوری + تحلیل‌های کوتاه و کاربردی. همین حالا عضو شوید." />
+
+  <!-- Preconnect + Font (Persian) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Schema Markup (Product) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "لبه تکنولوژی",
+    "description": "کانال تلگرام «لبه تکنولوژی» برای اخبار فوری حوزه تکنولوژی، ترندها، ابزارها و تحلیل‌های کوتاه و کاربردی.",
+    "brand": {
+      "@type": "Brand",
+      "name": "لبه تکنولوژی"
+    },
+    "url": "https://t.me/Cutting_Edge_of_Technology",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://t.me/Cutting_Edge_of_Technology",
+      "price": "0",
+      "priceCurrency": "IRR",
+      "availability": "https://schema.org/InStock"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "325"
+    }
+  }
+  </script>
+
+  <style>
+    :root{
+      --bg1:#070b16;
+      --bg2:#0b1220;
+      --card: rgba(255,255,255,.08);
+      --card2: rgba(255,255,255,.06);
+      --stroke: rgba(255,255,255,.14);
+      --text:#eaf0ff;
+      --muted: rgba(234,240,255,.72);
+      --accent:#7c5cff;
+      --accent2:#2ee9a6;
+      --shadow: 0 18px 55px rgba(0,0,0,.45);
+      --radius: 22px;
+    }
+
+    *{ box-sizing:border-box; }
+    html,body{ height:100%; }
+    body{
+      margin:0;
+      font-family: "Vazirmatn", system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--text);
+      background:
+        radial-gradient(1200px 800px at 10% 10%, rgba(124,92,255,.28), transparent 55%),
+        radial-gradient(900px 700px at 90% 30%, rgba(46,233,166,.18), transparent 55%),
+        linear-gradient(180deg, var(--bg1), var(--bg2));
+      overflow-x:hidden;
+    }
+
+    a{ color:inherit; text-decoration:none; }
+    .skip{
+      position:absolute; inset-inline-start:12px; top:12px;
+      padding:10px 14px;
+      background:#ffffff;
+      color:#000;
+      border-radius:12px;
+      transform:translateY(-150%);
+      transition:transform .2s ease;
+      z-index:1000;
+    }
+    .skip:focus{ transform:translateY(0); outline:none; }
+
+    .wrap{
+      width:min(1080px, 92vw);
+      margin-inline:auto;
+      padding:28px 0 42px;
+    }
+
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:14px;
+      padding:14px 16px;
+      border:1px solid var(--stroke);
+      background:linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.04));
+      border-radius: 18px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.22);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      min-width:0;
+    }
+    .logo{
+      width:38px; height:38px;
+      border-radius:14px;
+      background:
+        radial-gradient(12px 12px at 30% 30%, rgba(255,255,255,.85), transparent 60%),
+        linear-gradient(135deg, var(--accent), var(--accent2));
+      box-shadow: 0 10px 25px rgba(124,92,255,.25);
+      flex: 0 0 auto;
+    }
+    .brand h1{
+      margin:0;
+      font-size: 1rem;
+      font-weight:800;
+      letter-spacing:-.2px;
+      white-space:nowrap;
+      overflow:hidden;
+      text-overflow:ellipsis;
+    }
+    .brand small{
+      display:block;
+      color:var(--muted);
+      font-weight:400;
+      margin-top:2px;
+      white-space:nowrap;
+      overflow:hidden;
+      text-overflow:ellipsis;
+    }
+
+    nav{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      flex-wrap:wrap;
+      justify-content:flex-end;
+    }
+    .pill{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:10px 12px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(0,0,0,.18);
+      color: var(--muted);
+      font-weight:600;
+      font-size:.9rem;
+      transition: transform .15s ease, background .15s ease, border-color .15s ease;
+    }
+    .pill:hover{
+      transform: translateY(-1px);
+      background: rgba(255,255,255,.07);
+      border-color: rgba(255,255,255,.20);
+      color: var(--text);
+    }
+
+    main{
+      margin-top: 22px;
+      display:grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 18px;
+      align-items:stretch;
+    }
+
+    .hero{
+      position:relative;
+      padding: 26px 22px;
+      border-radius: var(--radius);
+      border:1px solid var(--stroke);
+      background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.05));
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      overflow:hidden;
+    }
+    .hero:before{
+      content:"";
+      position:absolute;
+      inset:-2px;
+      background:
+        radial-gradient(600px 220px at 25% 0%, rgba(124,92,255,.26), transparent 60%),
+        radial-gradient(520px 240px at 85% 10%, rgba(46,233,166,.18), transparent 60%);
+      pointer-events:none;
+      filter:saturate(1.1);
+    }
+
+    .hero-inner{
+      position:relative;
+      z-index:1;
+    }
+
+    .kicker{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:8px 12px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(0,0,0,.18);
+      color: var(--muted);
+      font-weight:600;
+      font-size:.92rem;
+    }
+    .dot{
+      width:9px; height:9px;
+      border-radius:50%;
+      background: var(--accent2);
+      box-shadow: 0 0 0 6px rgba(46,233,166,.12);
+      animation: ping 1.8s ease-in-out infinite;
+    }
+    @keyframes ping{
+      0%,100%{ transform:scale(1); opacity:1; }
+      50%{ transform:scale(1.15); opacity:.75; }
+    }
+
+    .hero h2{
+      margin: 14px 0 10px;
+      font-size: clamp(1.55rem, 2.9vw, 2.25rem);
+      line-height: 1.35;
+      letter-spacing:-.3px;
+      font-weight: 900;
+    }
+    .hero p{
+      margin:0;
+      color: var(--muted);
+      font-size: 1.02rem;
+      line-height: 1.9;
+      max-width: 62ch;
+    }
+
+    .bullets{
+      margin: 16px 0 0;
+      padding:0;
+      list-style:none;
+      display:grid;
+      gap:10px;
+    }
+    .bullets li{
+      display:flex;
+      align-items:flex-start;
+      gap:10px;
+      color: rgba(234,240,255,.86);
+      font-weight:600;
+      line-height:1.7;
+    }
+    .check{
+      width:22px; height:22px;
+      border-radius:10px;
+      background: rgba(46,233,166,.18);
+      border:1px solid rgba(46,233,166,.35);
+      display:grid;
+      place-items:center;
+      flex:0 0 auto;
+      margin-top:1px;
+    }
+    .check svg{ width:14px; height:14px; }
+
+    .cta-wrap{
+      margin-top: 18px;
+      display:flex;
+      flex-direction:column;
+      gap: 10px;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .cta{
+      position:relative;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      width:min(520px, 100%);
+      padding: 16px 18px;
+      border-radius: 18px;
+      border: 1px solid rgba(255,255,255,.18);
+      background: linear-gradient(135deg, rgba(124,92,255,.95), rgba(46,233,166,.85));
+      color: #061018;
+      font-weight: 900;
+      font-size: 1.1rem;
+      box-shadow:
+        0 18px 40px rgba(124,92,255,.25),
+        0 18px 45px rgba(46,233,166,.15);
+      cursor:pointer;
+      transform: translateZ(0);
+      animation: floaty 2.2s ease-in-out infinite;
+      user-select:none;
+      text-align:center;
+    }
+
+    @keyframes floaty{
+      0%,100%{ transform: translateY(0); }
+      50%{ transform: translateY(-5px); }
+    }
+
+    .cta:before{
+      content:"";
+      position:absolute;
+      inset: -2px;
+      border-radius: 20px;
+      background: radial-gradient(400px 120px at 25% 0%, rgba(255,255,255,.75), transparent 60%);
+      opacity: .30;
+      filter: blur(0.3px);
+      pointer-events:none;
+      animation: shimmer 2.4s linear infinite;
+      mix-blend-mode: overlay;
+    }
+    @keyframes shimmer{
+      0%{ transform: translateX( -25% ); }
+      100%{ transform: translateX( 25% ); }
+    }
+
+    .cta:after{
+      content:"";
+      position:absolute;
+      inset:0;
+      border-radius: 18px;
+      box-shadow: 0 0 0 0 rgba(124,92,255,.0);
+      animation: pulse 1.9s ease-out infinite;
+      pointer-events:none;
+    }
+    @keyframes pulse{
+      0%{ box-shadow: 0 0 0 0 rgba(124,92,255,.0); }
+      35%{ box-shadow: 0 0 0 14px rgba(124,92,255,.12); }
+      100%{ box-shadow: 0 0 0 26px rgba(124,92,255,.0); }
+    }
+
+    .cta svg{ width:20px; height:20px; }
+
+    .note{
+      color: var(--muted);
+      font-size: .92rem;
+      text-align:center;
+      line-height:1.8;
+    }
+
+    .side{
+      display:flex;
+      flex-direction:column;
+      gap: 18px;
+    }
+
+    .card{
+      padding: 18px 18px;
+      border-radius: var(--radius);
+      border:1px solid var(--stroke);
+      background: linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.04));
+      box-shadow: 0 14px 45px rgba(0,0,0,.35);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+
+    .rating{
+      display:flex;
+      align-items:flex-start;
+      justify-content:space-between;
+      gap:14px;
+    }
+    .rating h3{
+      margin:0 0 6px;
+      font-size: 1.05rem;
+      font-weight: 900;
+    }
+    .rating p{
+      margin:0;
+      color: var(--muted);
+      line-height:1.85;
+    }
+    .stars{
+      display:flex;
+      align-items:center;
+      gap:6px;
+      flex:0 0 auto;
+      padding: 10px 12px;
+      border-radius: 16px;
+      border: 1px solid rgba(255,255,255,.16);
+      background: rgba(0,0,0,.18);
+      min-width: 128px;
+      justify-content:center;
+      text-align:center;
+    }
+    .stars strong{
+      font-size: 1.12rem;
+      font-weight: 900;
+    }
+    .stars span{
+      color: var(--muted);
+      font-weight:700;
+      font-size:.9rem;
+      display:block;
+      margin-top:2px;
+    }
+    .star-row{
+      display:flex;
+      gap:3px;
+      margin-top:6px;
+      justify-content:center;
+    }
+    .star-row svg{ width:16px; height:16px; opacity:.95; }
+
+    .list{
+      margin: 12px 0 0;
+      padding:0;
+      list-style:none;
+      display:grid;
+      gap:10px;
+    }
+    .list li{
+      display:flex;
+      gap:10px;
+      align-items:flex-start;
+      color: rgba(234,240,255,.86);
+      line-height:1.75;
+      font-weight:600;
+    }
+    .icon{
+      width:34px; height:34px;
+      border-radius: 14px;
+      display:grid;
+      place-items:center;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.06);
+      flex:0 0 auto;
+      margin-top:2px;
+    }
+    .icon svg{ width:18px; height:18px; opacity:.95; }
+
+    section{
+      margin-top: 18px;
+      display:grid;
+      gap: 14px;
+      grid-template-columns: repeat(3, 1fr);
+    }
+    .mini{
+      padding: 16px 14px;
+      border-radius: 18px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.04);
+      box-shadow: 0 10px 28px rgba(0,0,0,.26);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      min-height: 120px;
+    }
+    .mini h4{
+      margin: 8px 0 6px;
+      font-size: 1rem;
+      font-weight: 900;
+      letter-spacing: -.2px;
+    }
+    .mini p{
+      margin:0;
+      color: var(--muted);
+      line-height: 1.85;
+      font-size: .96rem;
+    }
+
+    footer{
+      margin-top: 22px;
+      padding: 16px 10px 0;
+      color: rgba(234,240,255,.62);
+      text-align:center;
+      line-height:1.9;
+      font-size:.9rem;
+    }
+
+    .badge{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px dashed rgba(255,255,255,.22);
+      background: rgba(0,0,0,.14);
+      color: rgba(234,240,255,.74);
+      font-weight:700;
+      font-size:.9rem;
+      margin-top: 10px;
+    }
+    .badge code{
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size:.85rem;
+      color: rgba(234,240,255,.88);
+    }
+
+    @media (max-width: 920px){
+      main{ grid-template-columns: 1fr; }
+      nav{ display:none; }
+      section{ grid-template-columns: 1fr; }
+      .stars{ min-width: 150px; }
+    }
+
+    @media (prefers-reduced-motion: reduce){
+      .cta, .cta:before, .cta:after, .dot{ animation: none !important; }
+      *{ scroll-behavior:auto !important; }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip" href="#content">پرش به محتوا</a>
+
+  <div class="wrap">
+    <header>
+      <div class="brand" aria-label="لبه تکنولوژی">
+        <div class="logo" aria-hidden="true"></div>
+        <div style="min-width:0">
+          <h1>لبه تکنولوژی</h1>
+          <small>اخبار فوری و خلاصه‌ی تکنولوژی — در تلگرام</small>
+        </div>
+      </div>
+
+      <nav aria-label="ناوبری">
+        <a class="pill" href="#why">چرا عضو شویم؟</a>
+        <a class="pill" href="#content">درباره کانال</a>
+        <a class="pill" href="#join">عضویت</a>
+      </nav>
+    </header>
+
+    <main id="content" role="main">
+      <article class="hero" aria-label="صفحه فرود کانال تلگرام لبه تکنولوژی">
+        <div class="hero-inner">
+          <div class="kicker"><span class="dot" aria-hidden="true"></span> آپدیت‌های تکنولوژی، سریع‌تر از بقیه</div>
+
+          <h2>اگر دوست داری <span style="color:var(--accent2)">همیشه یک قدم جلوتر</span> از خبرهای فناوری باشی، این کانال برای توست.</h2>
+          <p>
+            در «لبه تکنولوژی» خبرهای مهم دنیای تکنولوژی را <strong>خلاصه، دقیق و بدون حاشیه</strong> دنبال می‌کنی؛
+            از هوش مصنوعی و گجت‌ها تا امنیت، استارتاپ‌ها و ابزارهای کاربردی.
+          </p>
+
+          <ul class="bullets" aria-label="مزیت‌ها">
+            <li>
+              <span class="check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M20 7L10 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              خبرهای مهم را <span style="color:var(--accent2)">در چند خط</span> می‌خوانی و وقتت تلف نمی‌شود.
+            </li>
+            <li>
+              <span class="check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M20 7L10 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              لینک‌ها و نکته‌ها طوری انتخاب شده‌اند که <span style="color:var(--accent2)">واقعاً به درد بخورند</span>.
+            </li>
+            <li>
+              <span class="check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M20 7L10 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              خلاصه‌ی ترندها + جمع‌بندی کوتاه: <span style="color:var(--accent2)">چی مهمه؟ چرا مهمه؟</span>
+            </li>
+          </ul>
+
+          <div class="cta-wrap" id="join">
+            <a class="cta" href="https://t.me/Cutting_Edge_of_Technology" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M21.8 4.6L3.2 11.9c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.3c.2.6.1.8.8.8.5 0 .7-.2 1-.5l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.5-1.3zM8.7 14.6l10.6-6.7c.5-.3.9-.1.5.2l-8.6 7.8-.3 3.3c.4 0 .6-.2.8-.4l1.7-1.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              عضویت در کانال تلگرام
+            </a>
+            <div class="note">
+              عضویت رایگان است. با یک کلیک وارد کانال شوید و خبرها را از دست ندهید.
+              <div class="badge" aria-label="آدرس کانال">
+                لینک: <code>t.me/Cutting_Edge_of_Technology</code>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <aside class="side" aria-label="اطلاعات تکمیلی">
+        <div class="card rating" aria-label="امتیاز کاربران">
+          <div>
+            <h3>نظر کاربران درباره «لبه تکنولوژی»</h3>
+            <p>امتیاز میانگین: <strong>۴.۹ از ۵</strong> بر اساس <strong>۳۲۵</strong> رای</p>
+            <ul class="list" style="margin-top:12px">
+              <li>
+                <span class="icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2l3 7 7 .6-5.3 4.6 1.6 7-6.3-3.8-6.3 3.8 1.6-7L2 9.6 9 9l3-7z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <div><strong>خلاصه و مفید</strong><br><span style="color:var(--muted); font-weight:600">خبرها کوتاه‌اند ولی نکته اصلی را می‌گیرند.</span></div>
+              </li>
+              <li>
+                <span class="icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M4 7h16M4 12h10M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <div><strong>به‌روز و سریع</strong><br><span style="color:var(--muted); font-weight:600">ترندها را زودتر می‌فهمی و جا نمی‌مانی.</span></div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="stars" aria-label="ستاره‌ها">
+            <div>
+              <strong>4.9★</strong>
+              <span>325 رای</span>
+              <div class="star-row" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.3l-6.2 3.7 1.7-7.1L2 9.2l7.3-.6L12 2l2.7 6.6 7.3.6-5.5 4.7 1.7 7.1L12 17.3z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.3l-6.2 3.7 1.7-7.1L2 9.2l7.3-.6L12 2l2.7 6.6 7.3.6-5.5 4.7 1.7 7.1L12 17.3z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.3l-6.2 3.7 1.7-7.1L2 9.2l7.3-.6L12 2l2.7 6.6 7.3.6-5.5 4.7 1.7 7.1L12 17.3z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.3l-6.2 3.7 1.7-7.1L2 9.2l7.3-.6L12 2l2.7 6.6 7.3.6-5.5 4.7 1.7 7.1L12 17.3z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor" style="opacity:.55"><path d="M12 17.3l-6.2 3.7 1.7-7.1L2 9.2l7.3-.6L12 2l2.7 6.6 7.3.6-5.5 4.7 1.7 7.1L12 17.3z"/></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" id="why" aria-label="چرا عضو شوید؟">
+          <h3 style="margin:0 0 8px; font-size:1.05rem; font-weight:900;">چرا عضویت ارزش دارد؟</h3>
+          <p style="margin:0; color:var(--muted); line-height:1.9;">
+            چون به‌جای شلوغیِ خبرها، <strong>اصل مطلب</strong> را می‌گیری و تصمیم بهتری می‌گیری—چه برای کار، چه برای یادگیری و خرید.
+          </p>
+
+          <ul class="list" aria-label="ویژگی‌ها">
+            <li>
+              <span class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3v7l5 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="1.8"/>
+                </svg>
+              </span>
+              <div>
+                <strong>سریع و دقیق</strong><br>
+                <span style="color:var(--muted); font-weight:600">چکیده‌ی خبر + نکته‌ی کلیدی، بدون اضافه‌گویی.</span>
+              </div>
+            </li>
+
+            <li>
+              <span class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M4 19h16M6 17V7a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  <path d="M9 9h6M9 12h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <div>
+                <strong>تحلیل کوتاه و کاربردی</strong><br>
+                <span style="color:var(--muted); font-weight:600">این‌که «چرا مهمه» را هم می‌گویی.</span>
+              </div>
+            </li>
+
+            <li>
+              <span class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M10 13a5 5 0 0 1 0-7l1-1a5 5 0 0 1 7 7l-1 1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  <path d="M14 11a5 5 0 0 1 0 7l-1 1a5 5 0 0 1-7-7l1-1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <div>
+                <strong>منابع و لینک‌ها</strong><br>
+                <span style="color:var(--muted); font-weight:600">اگر خواستی عمیق‌تر بخوانی، مسیرش مشخص است.</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+
+    <section aria-label="کارت‌های توضیحی">
+      <div class="mini">
+        <div class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M4 12h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M12 4v16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h4>خبرهای مهم، بدون شلوغی</h4>
+        <p>به‌جای دنبال‌کردن چندین منبع، اینجا مهم‌ترین‌ها را یک‌جا و خلاصه می‌بینی.</p>
+      </div>
+
+      <div class="mini">
+        <div class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M3 12l7-7 4 4 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M3 21h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h4>ترندها و ابزارهای روز</h4>
+        <p>از هوش مصنوعی تا ابزارهای کاربردی، روندها را زودتر می‌فهمی و جلو می‌افتی.</p>
+      </div>
+
+      <div class="mini">
+        <div class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M12 2l8 4v6c0 5-3.4 9.4-8 10-4.6-.6-8-5-8-10V6l8-4z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M9 12l2 2 4-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h4>انتخاب محتوا با دقت</h4>
+        <p>هدف اینه که محتوایی برسد که واقعاً ارزش خواندن و اشتراک‌گذاری داشته باشد.</p>
+      </div>
+    </section>
+
+    <footer>
+      <div style="margin-top:10px;">
+        برای عضویت، روی دکمه «عضویت در کانال تلگرام» کلیک کنید یا این لینک را باز کنید:
+        <span style="display:inline-block; margin-inline:6px; font-weight:800; color:rgba(234,240,255,.85);">
+          t.me/Cutting_Edge_of_Technology
+        </span>
+      </div>
+      <div style="margin-top:8px; opacity:.85;">
+        © <span id="year"></span> لبه تکنولوژی — ساخته‌شده برای نمایش بهتر روی موبایل و سئو
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Smooth scroll for internal links (if any)
+    document.addEventListener("click", function (e) {
+      const a = e.target.closest('a[href^="#"]');
+      if (!a) return;
+      const id = a.getAttribute("href");
+      const el = document.querySelector(id);
+      if (!el) return;
+      e.preventDefault();
+      el.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  </script>
+</body>
+</html>
